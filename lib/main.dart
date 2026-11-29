@@ -48,6 +48,10 @@ const _privacyPolicyUrl = String.fromEnvironment(
   'PRIVACY_POLICY_URL',
   defaultValue: 'https://pnsaer.cc/privacy.html',
 );
+const _iosPrivacyPolicyUrl = String.fromEnvironment(
+  'IOS_PRIVACY_POLICY_URL',
+  defaultValue: 'https://xxjrq.github.io/avenlira-vpn-ios/privacy.html',
+);
 const _termsOfUseUrl = String.fromEnvironment(
   'TERMS_OF_USE_URL',
   defaultValue: 'https://pnsaer.cc/terms.html',
@@ -659,7 +663,7 @@ Future<void> main() async {
         themeMode: savedThemeMode,
         home: IosVpnHome(
           preferences: preferences,
-          privacyPolicy: Uri.parse(_privacyPolicyUrl),
+          privacyPolicy: Uri.parse(_iosPrivacyPolicyUrl),
           termsOfUse: Uri.parse(_termsOfUseUrl),
         ),
       ),

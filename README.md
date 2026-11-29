@@ -1,12 +1,14 @@
 # Avenlira VPN iOS corresponding source
 
-Corresponding source for Avenlira VPN on iOS, version 1.0.0 (build 1), published by MY DUC STATIONERY TRADING COMPANY LIMITED. The iOS client source is provided under GPL-3.0-or-later. See component files for their respective licenses.
+Corresponding source for Avenlira VPN on iOS, version 1.0.0 (build 2), published by MY DUC STATIONERY TRADING COMPANY LIMITED. The iOS client source is provided under GPL-3.0-or-later. See component files for their respective licenses.
+
+[Avenlira VPN for iOS Privacy Policy](https://xxjrq.github.io/avenlira-vpn-ios/privacy.html)
 
 ## Build
 
 1. Install Flutter 3.44.5, Dart 3.12.2, Xcode 26.2 or later, and CocoaPods.
 2. Run `flutter pub get` in this directory.
-3. Run `flutter build ipa --release --no-codesign --dart-define=APP_CHANNEL=gp` from the repository root. This creates the app and PacketTunnel archive. Before signing for the App Store, run `tool/prepare-ios-store-app.sh` with the archived `Runner.app` path to keep the supported OpenSSL device slice. To install or distribute a build, use an Apple Developer team and enable Network Extensions, App Groups and the shared Keychain group for both targets.
+3. Run `flutter build ipa --release --no-codesign --build-number 2 --dart-define=APP_CHANNEL=gp` from the repository root. This creates the app and PacketTunnel archive. Before signing for the App Store, run `tool/prepare-ios-store-app.sh` with the archived `Runner.app` path to keep the supported OpenSSL device slice. To install or distribute a build, use an Apple Developer team and enable Network Extensions, App Groups and the shared Keychain group for both targets.
 
 The Flutter dependency versions are in `pubspec.lock`. CocoaPods and Swift Package Manager use their respective lockfiles under `ios/`.
 

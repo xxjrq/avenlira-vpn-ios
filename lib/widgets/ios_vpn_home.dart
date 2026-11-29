@@ -125,6 +125,10 @@ class _IosVpnHomeState extends State<IosVpnHome> {
           'to route it. The app uses time spent connected to count down your '
           'daily allowance. No account or purchase is required.',
         ),
+        const SizedBox(height: 12),
+        const Text(
+          'Service logs are kept for one month. We do not sell your data.',
+        ),
         const SizedBox(height: 24),
         FilledButton(
           onPressed: _saving ? null : _accept,
